@@ -100,8 +100,7 @@ O **KNN (`K=5`)** foi escolhido para o sistema de automação predial por entreg
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/Juyuria/predicao-ocupacao-iot.git](https://github.com/Juyuria/predicao-ocupacao-iot.git)
-   cd predicao-ocupacao-iot
+git clone https://github.com/Juyuria/predicao-ocupacao-iot.git
    ```
 2. **Crie e ative um ambiente virtual (opcional):**
    ```bash
